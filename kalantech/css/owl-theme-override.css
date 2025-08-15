@@ -1,0 +1,41 @@
+/* Remplacement des couleurs vertes des thèmes Owl Carousel */
+
+/* Thème vert par défaut -> Thème bleu */
+.owl-theme .owl-dots .owl-dot.active span,
+.owl-theme .owl-dots .owl-dot:hover span {
+    background: #1842b6 !important;
+}
+
+.owl-theme .owl-nav [class*='owl-']:hover {
+    background: #1842b6 !important;
+}
+
+/* Thème vert spécifique -> Thème bleu */
+.owl-theme.green .owl-dots .owl-dot.active span,
+.owl-theme.green .owl-dots .owl-dot:hover span {
+    background: #1842b6 !important;
+}
+
+.owl-theme.green .owl-nav [class*='owl-']:hover {
+    background: #1842b6 !important;
+}
+
+/* Navigation des carousels */
+.owl-nav button {
+    color: #1842b6 !important;
+}
+
+.owl-nav button:hover {
+    background-color: #1842b6 !important;
+    color: white !important;
+}
+
+/* Indicateurs de pagination */
+.owl-dots .owl-dot span {
+    background: #d1d9f0 !important;
+}
+
+.owl-dots .owl-dot.active span,
+.owl-dots .owl-dot:hover span {
+    background: #1842b6 !important;
+}

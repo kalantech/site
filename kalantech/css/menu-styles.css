@@ -1,0 +1,33 @@
+/* Styles pour les menus actifs et le texte de la note */
+
+/* Texte "Technology Learning and Skills Developement Gateway" en blanc */
+#note.text-secondary {
+    color: #ffffff !important;
+}
+
+#note.text-secondary small {
+    color: #ffffff !important;
+}
+
+/* Style des menus actifs : texte blanc avec soulignement */
+.navbar .navbar-nav .nav-link.active {
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-decoration-color: #ffffff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+/* Hover sur les menus actifs */
+.navbar .navbar-nav .nav-link.active:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+    text-decoration-color: #ffffff;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+/* Style des menus au survol (non actifs) */
+.navbar .navbar-nav .nav-link:hover:not(.active) {
+    color: #1842b6 !important;
+}

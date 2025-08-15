@@ -1,0 +1,70 @@
+{
+  "project": {
+    "name": "Kalantech Website",
+    "version": "2.0.0",
+    "description": "Portail d'apprentissage technologique et de développement des compétences"
+  },
+  "deployment": {
+    "github": {
+      "repository": "https://github.com/kalantech/website.git",
+      "branch": "main",
+      "auto_deploy": false
+    },
+    "server": {
+      "type": "static",
+      "requirements": [
+        "Serveur web (Apache/Nginx)",
+        "Support des fichiers statiques"
+      ]
+    }
+  },
+  "files": {
+    "css": [
+      "bootstrap.min.css",
+      "style.css",
+      "custom-colors.css",
+      "owl-theme-override.css",
+      "menu-styles.css"
+    ],
+    "js": [
+      "main.js",
+      "color-override.js"
+    ],
+    "html": [
+      "index.html",
+      "about.html",
+      "service.html",
+      "statisque.html",
+      "cloud.html",
+      "data.html",
+      "ia.html",
+      "blockchain.html",
+      "testimonial.html",
+      "team.html",
+      "project.html",
+      "contact.html",
+      "blog.html",
+      "404.html",
+      "team-member-1.html",
+      "team-member-2.html",
+      "team-member-3.html",
+      "team-member-4.html"
+    ]
+  },
+  "colors": {
+    "primary": "#1842b6",
+    "secondary": "#1842b6",
+    "success": "#0d4a8c",
+    "white": "#ffffff",
+    "dark": "#000103"
+  },
+  "contact": {
+    "email": "service@Kalantech.tech",
+    "phone": "+223 73 54 62 43",
+    "address": "Medina coura Rue 14",
+    "coordinates": {
+      "lat": 12.6519088745117,
+      "lng": -7.99419069290161
+    }
+  }
+}

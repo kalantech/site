@@ -1,0 +1,113 @@
+/* Remplacement des couleurs vertes par des couleurs bleues */
+
+/* Variables CSS personnalisées */
+:root {
+    --bs-secondary: #1842b6 !important;
+    --bs-success: #0d4a8c !important;
+}
+
+/* Boutons secondaires */
+.btn-secondary {
+    background-color: #1842b6 !important;
+    border-color: #1842b6 !important;
+}
+
+.btn-secondary:hover {
+    background-color: #0d4a8c !important;
+    border-color: #0d4a8c !important;
+}
+
+/* Boutons de succès */
+.btn-success {
+    background-color: #0d4a8c !important;
+    border-color: #0d4a8c !important;
+}
+
+.btn-success:hover {
+    background-color: #0a3a70 !important;
+    border-color: #0a3a70 !important;
+}
+
+/* Tableaux secondaires */
+.table-secondary {
+    --bs-table-bg: #d1d9f0 !important;
+    --bs-table-striped-bg: #c7cee4 !important;
+    --bs-table-striped-color: #000 !important;
+    --bs-table-active-bg: #bcc3d8 !important;
+    --bs-table-active-color: #000 !important;
+    --bs-table-hover-bg: #c1c9de !important;
+    --bs-table-hover-color: #000 !important;
+    color: #000 !important;
+    border-color: #bcc3d8 !important;
+}
+
+/* Tableaux de succès */
+.table-success {
+    --bs-table-bg: #d1e7dd !important;
+    --bs-table-striped-bg: #c7dbd2 !important;
+    --bs-table-striped-color: #000 !important;
+    --bs-table-active-bg: #bcd0c7 !important;
+    --bs-table-active-color: #000 !important;
+    --bs-table-hover-bg: #c1d6cc !important;
+    --bs-table-hover-color: #000 !important;
+    color: #000 !important;
+    border-color: #bcd0c7 !important;
+}
+
+/* Badges secondaires */
+.badge-secondary {
+    background-color: #1842b6 !important;
+}
+
+.badge-success {
+    background-color: #0d4a8c !important;
+}
+
+/* Alertes secondaires */
+.alert-secondary {
+    color: #000 !important;
+    background-color: #d1d9f0 !important;
+    border-color: #bcc3d8 !important;
+}
+
+.alert-success {
+    color: #000 !important;
+    background-color: #d1e7dd !important;
+    border-color: #bcd0c7 !important;
+}
+
+/* Liens secondaires */
+.text-secondary {
+    color: #1842b6 !important;
+}
+
+.text-success {
+    color: #0d4a8c !important;
+}
+
+/* Bordures secondaires */
+.border-secondary {
+    border-color: #1842b6 !important;
+}
+
+.border-success {
+    border-color: #0d4a8c !important;
+}
+
+/* Arrière-plans secondaires */
+.bg-secondary {
+    background-color: #1842b6 !important;
+}
+
+.bg-success {
+    background-color: #0d4a8c !important;
+}
+
+/* Arrière-plans secondaires clairs */
+.bg-secondary-subtle {
+    background-color: #d1d9f0 !important;
+}
+
+.bg-success-subtle {
+    background-color: #d1e7dd !important;
+}
