@@ -710,6 +710,7 @@ h1, h2, h3, h4, h5, h6 {
 .contact-item {
     display: flex;
     align-items: flex-start;
+    justify-content: space-between;
     margin-bottom: 2rem;
 }
 
@@ -721,9 +722,14 @@ h1, h2, h3, h4, h5, h6 {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-right: 1rem;
+    margin-left: 1rem;
     color: var(--white);
     font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.contact-details {
+    flex: 1;
 }
 
 .contact-details h5 {
